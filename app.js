@@ -83,3 +83,12 @@
   var mb=document.getElementById('mapa-btn');
   if(mb)mb.addEventListener('click',function(){var d=document.getElementById('mapa'),i=document.createElement('iframe');i.src=d.dataset.src;i.title='Mapa: ul. Mikołaja Kopernika 74, Puszczykowo';i.loading='lazy';i.referrerPolicy='no-referrer-when-downgrade';d.innerHTML='';d.appendChild(i);});
 })();
+
+// pętla wideo: odtwarzanie tylko w widoku, bez animacji przy ograniczonym ruchu
+(function(){
+  var v=document.querySelectorAll('.wideo-petla');
+  if(!v.length||!('IntersectionObserver' in window))return;
+  if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  var io=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){x.target.play().catch(function(){});}else{x.target.pause();}});},{rootMargin:'200px'});
+  v.forEach(function(x){io.observe(x);});
+})();

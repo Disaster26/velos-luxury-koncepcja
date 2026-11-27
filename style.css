@@ -95,7 +95,7 @@ p{margin:0}
 .kokpit{background:var(--cz);color:#fff;padding:var(--gap) 0}
 .kokpit-in{display:grid;gap:40px}
 .kokpit-foto{margin:0;position:relative}
-.kokpit-foto img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.kokpit-foto img,.kokpit-foto video{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;background:#0E0F11}
 .kokpit-foto::before{content:"";position:absolute;inset:14px;border:1.5px dashed rgba(210,169,85,.55);pointer-events:none;z-index:1}
 .wstep{margin-top:22px;color:#C9C7C2;font-size:18px;max-width:46ch}
 .funkcje{margin:36px 0 0;display:grid;gap:0}
@@ -352,7 +352,7 @@ p{margin:0}
 .galeria{display:grid;gap:12px;min-width:0}
 @media (min-width:960px){.galeria{position:sticky;top:calc(var(--hh) + 16px)}}
 .gal-glowne{margin:0;position:relative;background:#0E0F11}
-.gal-glowne img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.gal-glowne img{width:100%;aspect-ratio:3/4;object-fit:contain}
 @media (min-width:960px){.gal-glowne img{max-height:calc(100svh - var(--hh) - 140px);object-fit:contain}}
 .gal-s{position:absolute;top:50%;margin-top:-24px;width:48px;height:48px;border:0;background:rgba(14,15,17,.72);color:#fff;font-size:20px;cursor:pointer;border-radius:2px}
 .gal-s:hover{background:var(--zl);color:#111}
@@ -532,3 +532,12 @@ p{margin:0}
 body.menu-o{overflow:hidden}
 @media (min-width:960px){.stopka-in{align-items:start}}
 .zk-p .lista{margin-top:0}
+
+/* zdjęcie z wymiarami */
+.wym-foto{margin:0 0 28px;max-width:520px}
+.wym-foto a{display:block;background:#000}
+.wym-foto img{display:block;width:100%;height:auto}
+.wym-foto figcaption{font-size:14px;color:var(--mut);margin-top:8px}
+.wym-duze{max-width:none;margin:0}
+.det-b figcaption a{color:var(--zlc);font-weight:700}
+.det-b img{object-fit:contain;background:#000}
