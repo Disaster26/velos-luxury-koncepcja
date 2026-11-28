@@ -70,7 +70,8 @@
   var zam=document.getElementById('zam');
   if(zam){var ko=czytaj(),su=sumy(ko);
     document.getElementById('zam-poz').innerHTML=ko.length?ko.map(function(x){return '<p class="zp"><span>'+x.il+' x Fotel Velos-Luxury, '+x.n+'</span><b>'+zl(x.c*x.il)+'</b></p>';}).join(''):'<p class="zp">Koszyk jest pusty. <a href="'+P+'sklep/">Wybierz fotel</a></p>';
-    document.getElementById('zam-raz').textContent=zl(su.w);document.getElementById('zam-teraz').textContent=zl(su.t);
+    function dostawa(){var d=zam.querySelector('input[name=dost]:checked'),k=ko.length&&d?+d.dataset.koszt:0;document.getElementById('zam-dost').textContent=k?zl(k):'bezpłatnie';document.getElementById('zam-raz').textContent=zl(su.w+k);document.getElementById('zam-teraz').textContent=zl(su.t+k);}
+    dostawa();zam.addEventListener('change',function(e){if(e.target.name==='dost')dostawa();});
     var fv=document.getElementById('fv');fv.addEventListener('change',function(){document.getElementById('fv-pola').hidden=!fv.checked;});
     zam.addEventListener('submit',function(e){e.preventDefault();document.getElementById('zam-info').hidden=false;});}
 

@@ -64,11 +64,13 @@
       <label class="szer">Ulica i numer<input name="ulica" autocomplete="address-line1" required></label>
       <label>Kod pocztowy<input name="kod" autocomplete="postal-code" inputmode="numeric" required></label>
       <label>Miejscowość<input name="miasto" autocomplete="address-level2" required></label>
+      <label class="szer">Kraj<input name="kraj" autocomplete="country-name" value="Polska" required></label>
       <label class="zgoda szer"><input type="checkbox" id="fv"><span>Chcę fakturę VAT na firmę</span></label>
       <div class="fv-pola szer" id="fv-pola" hidden><label>Nazwa firmy<input name="firma" autocomplete="organization"></label><label>NIP<input name="nip" inputmode="numeric"></label></div>
       <fieldset class="szer z-sek"><legend>Dostawa</legend>
-        <label class="opc"><input type="radio" name="dost" value="kurier" checked><span><b>Kurier pod drzwi</b><small>fotel złożony, 2-3 dni robocze</small></span></label>
-        <label class="opc"><input type="radio" name="dost" value="odbior"><span><b>Odbiór osobisty</b><small>po ustaleniu terminu, Puszczykowo</small></span></label>
+        <label class="opc"><input type="radio" name="dost" value="kurier" data-koszt="0" checked><span><b>Kurier w Polsce, bezpłatnie</b><small>fotel złożony, 2-3 dni robocze</small></span></label>
+        <label class="opc"><input type="radio" name="dost" value="europa" data-koszt="500"><span><b>Kurier do innego kraju Europy, 500 zł</b><small>fotel złożony, termin podajemy po zamówieniu</small></span></label>
+        <label class="opc"><input type="radio" name="dost" value="odbior" data-koszt="0"><span><b>Odbiór osobisty</b><small>po ustaleniu terminu, Puszczykowo</small></span></label>
       </fieldset>
       <fieldset class="szer z-sek"><legend>Płatność</legend>
         <label class="opc"><input type="radio" name="pl" value="payu" checked><span><b>PayU</b><small>BLIK, szybki przelew, karta</small></span></label>
@@ -80,7 +82,7 @@
       <button class="btn szer" type="submit">Zamawiam i płacę</button>
       <p class="form-info szer" id="zam-info" hidden>To wersja testowa sklepu. Po uruchomieniu w tym miejscu nastąpi przejście do płatności PayU lub PayPal, a na podany adres trafi potwierdzenie zamówienia.</p>
     </form>
-    <aside class="kosz-suma" id="zam-suma"><h2>Twoje zamówienie</h2><div id="zam-poz"></div><dl><div><dt>Razem</dt><dd id="zam-raz"></dd></div><div><dt>Do zapłaty teraz</dt><dd id="zam-teraz"></dd></div></dl><a class="ks-dalej" href="../koszyk/">Zmień koszyk</a></aside>
+    <aside class="kosz-suma" id="zam-suma"><h2>Twoje zamówienie</h2><div id="zam-poz"></div><dl><div><dt>Dostawa</dt><dd id="zam-dost">bezpłatnie</dd></div><div><dt>Razem</dt><dd id="zam-raz"></dd></div><div><dt>Do zapłaty teraz</dt><dd id="zam-teraz"></dd></div></dl><a class="ks-dalej" href="../koszyk/">Zmień koszyk</a></aside>
   </div>
 </section>
 </main>
@@ -101,7 +103,7 @@
     </div>
     <div class="st-kol">
       <h2>Kontakt</h2>
-      <a href="tel:+48722145580">+48 722 145 580</a><a href="mailto:kontakt@velos-luxury.com">kontakt@velos-luxury.com</a><span>pon.-sob. 8:00-21:00</span>
+      <a href="tel:+48722145580">+48 722 145 580</a><a href="mailto:kontakt@velos-luxury.com">kontakt@velos-luxury.com</a><span>pon.-sob. 8:00-21:00, niedz. 9:00-19:00</span>
       <a href="https://www.instagram.com/velosluxury" rel="noopener">Instagram</a><a href="https://www.facebook.com/profile.php?id=61579041187604" rel="noopener">Facebook</a>
     </div>
     <div class="st-dol">
