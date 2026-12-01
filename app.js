@@ -17,7 +17,7 @@
   // dolny pasek na telefonie po przewinięciu
   var mob=document.getElementById('mob');
   function pasek(){mob.classList.toggle('widac',scrollY>innerHeight*.6);}
-  addEventListener('scroll',pasek,{passive:true});pasek();
+  addEventListener('scroll',pasek,{passive:true});requestAnimationFrame(pasek);
 
   // karuzela kolorów
   var k=document.querySelector('[data-karuzela]');
