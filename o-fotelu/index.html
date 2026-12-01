@@ -167,7 +167,7 @@
   <p>Używamy plików cookies, żeby sklep działał i żeby mierzyć ruch. Szczegóły w <a href="../polityka-prywatnosci/">polityce prywatności</a>.</p>
   <div><button type="button" class="btn btn-maly" data-zgoda="tak">Akceptuję</button><button type="button" class="btn btn-maly btn-obrys" data-zgoda="nie">Tylko niezbędne</button></div>
 </div>
-<script>try{if(!localStorage.getItem('velos-zgoda'))document.getElementById('cookies').hidden=false}catch(e){document.getElementById('cookies').hidden=false}</script>
+<script>try{if(!/wylinka-podglad/.test(location.hostname)&&!localStorage.getItem('velos-zgoda'))document.getElementById('cookies').hidden=false}catch(e){if(!/wylinka-podglad/.test(location.hostname))document.getElementById('cookies').hidden=false}</script>
 <div class="mob" id="mob"><a href="tel:+48722145580">Zadzwoń</a><a class="mob-cta" href="../fotel-velos/">Kup fotel</a></div>
 <script src="../app.js?v=2811" defer></script>
 </body>
