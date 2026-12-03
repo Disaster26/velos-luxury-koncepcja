@@ -172,6 +172,25 @@ p{margin:0}
 @media (min-width:700px){.real-siatka{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.real-tekst{grid-column:1/-1}}
 @media (min-width:1100px){.real-siatka{grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1fr);gap:32px}.real-tekst{grid-column:auto;padding:0 0 0 12px}}
 
+/* opinie */
+.opinie{background:#fff;padding:var(--gap) 0}
+.op-gora{display:grid;gap:20px;align-items:end}
+@media (min-width:960px){.op-gora{grid-template-columns:minmax(0,1fr) auto;gap:48px}}
+.op-lead{color:var(--mut);font-size:18px;max-width:52ch;margin-top:14px}
+.op-ocena{display:flex;align-items:center;gap:16px;padding:16px 22px;background:var(--sz);border-left:2px solid var(--zl);justify-self:start}
+.op-ocena b{font-family:Marcellus,serif;font-weight:400;font-size:44px;line-height:1;color:var(--tx)}
+.op-ocena span{display:grid;gap:2px;font-size:15px;color:var(--mut)}
+.op-gw,.op-ocena .op-gw{color:var(--zl);font-size:18px;letter-spacing:4px;line-height:1}
+.op-siatka{display:grid;gap:18px;margin-top:44px}
+@media (min-width:960px){.op-siatka{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}}
+.op-karta{display:flex;flex-direction:column;gap:18px;margin:0;background:var(--sz);padding:clamp(26px,3vw,40px);border-top:2px solid var(--zl)}
+.op-karta blockquote{margin:0;font-size:17px;line-height:1.65;color:var(--tx);flex:1}
+.op-karta figcaption{display:grid;gap:3px;padding-top:16px;background:repeating-linear-gradient(90deg,var(--zl) 0 6px,transparent 6px 10px) 0 0/100% 1.5px no-repeat}
+.op-karta figcaption b{font-family:Marcellus,serif;font-weight:400;font-size:21px}
+.op-karta figcaption span{font-size:14px;color:var(--mut)}
+.op-dol{display:flex;flex-wrap:wrap;align-items:center;gap:14px 28px;margin-top:36px}
+.op-dol a:not(.btn){color:var(--zlc);font-weight:700}
+
 /* pytania */
 .pytania{background:#fff;padding:var(--gap) 0}
 .pyt-in{display:grid;gap:36px}
@@ -674,6 +693,39 @@ body.menu-o{overflow:hidden}
         <p>Chcesz zobaczyć fotel na żywo przed zakupem? Zadzwoń, ustalimy prezentację albo odbiór osobisty.</p>
         <a class="btn" href="realizacje/">Zobacz realizacje</a>
       </div>
+    </div>
+  </div>
+</section>
+
+<section class="opinie" id="opinie">
+  <div class="wrap">
+    <div class="op-gora">
+      <div>
+        <h2>Opinie klientów</h2>
+        <p class="op-lead">Co piszą osoby, które pracują na fotelu Velos-Luxury na co dzień. Opinie z profilu firmy w Google.</p>
+      </div>
+      <p class="op-ocena"><b>5,0</b><span><span class="op-gw" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>3 opinie w Google</span></p>
+    </div>
+    <div class="op-siatka">
+      <figure class="op-karta">
+        <span class="op-gw" role="img" aria-label="Ocena 5 na 5">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+        <blockquote><p>Fotel zdecydowanie wart swojej ceny. Jakość wykonania, komfort oraz dostępne funkcje robią ogromne wrażenie. Na szczególne wyróżnienie zasługuje Pan Bartosz, właściciel firmy, który wykazuje się pełnym profesjonalizmem, ogromnym zaangażowaniem i indywidualnym podejściem do klienta. Widać, że tworzy swoją markę z pasją i naprawdę zależy mu na zadowoleniu kupujących. Zdecydowanie polecam!</p></blockquote>
+        <figcaption><b>Maksymilian S.</b><span>opinia w Google, listopad 2026</span></figcaption>
+      </figure>
+      <figure class="op-karta">
+        <span class="op-gw" role="img" aria-label="Ocena 5 na 5">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+        <blockquote><p>Z Panem Bartoszem rozmawiałem po raz pierwszy już w lutym 2025 roku, jednak na zakup zdecydowałem się dopiero trzy miesiące temu. Dzisiaj żałuję, że tak długo zwlekałem. Ostatnio, będąc u znajomego, usiadłem na zwykłym fotelu biurowym i dopiero wtedy zdałem sobie sprawę, do jakiego komfortu się przyzwyczaiłem. Różnica jest ogromna. Nie wyobrażam sobie już powrotu do tradycyjnego fotela biurowego. Zdecydowanie polecam!</p></blockquote>
+        <figcaption><b>Kacper</b><span>opinia w Google, grudzień 2026</span></figcaption>
+      </figure>
+      <figure class="op-karta">
+        <span class="op-gw" role="img" aria-label="Ocena 5 na 5">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+        <blockquote><p>Pełen profesjonalizm było czuć od Pana Bartosza, fotel doskonałej jakości świetnie sprawuje się w gabinecie. Każdemu śmiało mogę polecić fotele od Velos Luxury</p></blockquote>
+        <figcaption><b>Tymek H.</b><span>opinia w Google, grudzień 2026</span></figcaption>
+      </figure>
+    </div>
+    <div class="op-dol">
+      <a class="btn btn-ciemny" href="https://g.page/r/CWqxsfhdK-9NEBM" target="_blank" rel="noopener">Wszystkie opinie w Google</a>
+      <a href="https://g.page/r/CWqxsfhdK-9NEBM/review" target="_blank" rel="noopener">Masz już fotel? Wystaw opinię</a>
     </div>
   </div>
 </section>
