@@ -82,7 +82,7 @@
 
   // mapa po kliknięciu
   var mb=document.getElementById('mapa-btn');
-  if(mb)mb.addEventListener('click',function(){var d=document.getElementById('mapa'),i=document.createElement('iframe');i.src=d.dataset.src;i.title='Mapa: ul. Mikołaja Kopernika 74, Puszczykowo';i.loading='lazy';i.referrerPolicy='no-referrer-when-downgrade';d.innerHTML='';d.appendChild(i);});
+  if(mb)mb.addEventListener('click',function(){var d=document.getElementById('mapa'),i=document.createElement('iframe');i.src=d.dataset.src;i.title='Mapa: magazyn Velos-Luxury, ul. Spokojna 3, Luboń';i.loading='lazy';i.referrerPolicy='no-referrer-when-downgrade';d.innerHTML='';d.appendChild(i);});
 })();
 
 // pętla wideo: odtwarzanie tylko w widoku, bez animacji przy ograniczonym ruchu

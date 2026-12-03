@@ -176,6 +176,7 @@ p{margin:0}
 .kon-tel a{font-family:Marcellus,serif;font-size:clamp(30px,3vw,40px);color:var(--zl2);text-decoration:none}
 .kon-tel span{display:block;font-size:15px;color:var(--mut2)}
 .kon-dane a{color:inherit}
+.kon-mini{font-size:.86em;opacity:.8}
 .form{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;background:var(--cz2);padding:clamp(22px,3vw,40px);border:1px solid rgba(184,137,58,.3)}
 @media (min-width:600px){.form{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.form .szer,.form .btn,.form-info{grid-column:1/-1}}
 .form label{display:grid;gap:6px;font-size:14px;color:#C9C7C2;font-weight:600}
